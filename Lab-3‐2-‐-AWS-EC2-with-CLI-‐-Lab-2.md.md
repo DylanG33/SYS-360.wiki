@@ -20,5 +20,8 @@ _Using the reference at: https://docs.aws.amazon.com/cli/latest/reference/ec2/de
 
 <img src="https://github.com/user-attachments/assets/f562e1a1-6180-4092-bd05-65d16910adb2" />
 
+**Submit Screenshot showing that the Instances are terminated**
+
+<img src="https://github.com/user-attachments/assets/da9695d0-f88b-4df0-b4c9-c003cadba54f" />
 
 
